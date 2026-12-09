@@ -3,11 +3,11 @@ import { campuses, media, money } from "../content.js";
 import { tx, useI18n } from "../i18n.jsx";
 
 const campusPhotos = [
-  [media("hero-3.jpg"), "object-[center_20%]"],
-  [media("hero-2.jpg"), "object-[center_14%]"],
-  [media("stage-1.jpg"), "object-[center_72%]"],
-  [media("stage-4.jpg"), "object-[center_40%]"],
-  [media("stage-2.jpg"), "object-[center_28%]"],
+  media("hero-3.jpg"),
+  media("hero-2.jpg"),
+  media("stage-1.jpg"),
+  media("stage-4.jpg"),
+  media("stage-2.jpg"),
 ];
 
 function Block({ title, where, items, map, lang, onRequest, mapLabel }) {
@@ -49,7 +49,7 @@ export default function Campuses() {
 
       <div className="mt-12 space-y-5">
         {campuses.map((campus, index) => {
-          const [photo, focus] = campusPhotos[index] || campusPhotos[0];
+          const photo = campusPhotos[index] || campusPhotos[0];
           const imageRight = index % 2 === 1;
           return (
             <section id={campus.id} key={campus.id} className="scroll-mt-28 overflow-hidden rounded-[1.25rem] bg-card ring-1 ring-white/10">
@@ -57,7 +57,7 @@ export default function Campuses() {
                 <img
                   src={photo}
                   alt={t("stageAlt")}
-                  className={`h-72 w-full object-cover sm:h-80 md:h-[28rem] ${focus} ${imageRight ? "md:order-2" : ""}`}
+                  className={`h-auto w-full bg-paper object-contain ${imageRight ? "md:order-2" : ""}`}
                 />
                 <div className={`px-6 py-8 md:px-8 ${imageRight ? "md:order-1" : ""}`}>
                   <div className="flex flex-wrap items-end justify-between gap-3">

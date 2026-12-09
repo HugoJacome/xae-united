@@ -9,9 +9,9 @@ const ease = "duration-700 ease-[cubic-bezier(0.32,0.72,0,1)]";
 function HeroFrame() {
   const { t } = useI18n();
   const slides = [
-    [media("hero-1.jpg"), t("heroAlt1"), "object-[center_42%]"],
-    [media("hero-2.jpg"), t("heroAlt2"), "object-[center_16%]"],
-    [media("hero-3.jpg"), t("heroAlt3"), "object-[center_18%]"],
+    [media("hero-1.jpg"), t("heroAlt1")],
+    [media("hero-2.jpg"), t("heroAlt2")],
+    [media("hero-3.jpg"), t("heroAlt3")],
   ];
   const [index, setIndex] = useState(0);
 
@@ -24,13 +24,13 @@ function HeroFrame() {
 
   return (
     <div className="rounded-[1.4rem] bg-card p-1.5 shadow-[0_30px_70px_-36px_rgba(0,0,0,0.7)] ring-1 ring-white/10">
-      <div className="relative h-[46dvh] min-h-[280px] max-h-[560px] overflow-hidden rounded-[1.15rem] border-l-4 border-ember lg:h-[62dvh]">
-        {slides.map(([src, alt, focus], slide) => (
+      <div className="relative h-[46dvh] min-h-[280px] max-h-[560px] overflow-hidden rounded-[1.15rem] border-l-4 border-ember bg-paper lg:h-[62dvh]">
+        {slides.map(([src, alt], slide) => (
           <img
             key={src}
             src={src}
             alt={slide === index ? alt : ""}
-            className={`absolute inset-0 h-full w-full object-cover ${focus} transition-opacity duration-[1100ms] ease-[cubic-bezier(0.32,0.72,0,1)] ${slide === index ? "opacity-100" : "opacity-0"}`}
+            className={`absolute inset-0 h-full w-full object-contain transition-opacity duration-[1100ms] ease-[cubic-bezier(0.32,0.72,0,1)] ${slide === index ? "opacity-100" : "opacity-0"}`}
           />
         ))}
         <div className="absolute bottom-3 left-3 flex gap-1.5 rounded-full bg-black/50 px-2.5 py-2">
@@ -181,7 +181,7 @@ export default function Home() {
         <div className="lg:col-span-5">
           <div className="relative mx-auto max-w-md">
             <img src={media("xavier.jpg")} alt="" className="absolute inset-4 scale-105 rounded-[1.5rem] opacity-70 blur-2xl" />
-            <img src={media("xavier.jpg")} alt={t("coachAlt")} className="relative w-full rounded-[1.25rem] object-cover shadow-[0_24px_50px_-32px_rgba(18,40,70,0.55)]" />
+            <img src={media("xavier.jpg")} alt={t("coachAlt")} className="relative w-full rounded-[1.25rem] object-contain shadow-[0_24px_50px_-32px_rgba(18,40,70,0.55)]" />
           </div>
         </div>
         <div className="lg:col-span-7">

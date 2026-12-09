@@ -8,9 +8,10 @@ import { useAcademy } from "../state.jsx";
 const ease = "duration-500 ease-[cubic-bezier(0.32,0.72,0,1)]";
 
 const socialIcons = {
+  facebook: FacebookLogo,
+  whatsapp: WhatsappLogo,
   instagram: InstagramLogo,
   tiktok: TiktokLogo,
-  facebook: FacebookLogo,
 };
 
 function SocialLinks({ compact = false, className = "" }) {

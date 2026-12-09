@@ -7,9 +7,10 @@ export const phoneHref = "tel:+12032743776";
 export const whatsappHref = "https://wa.me/12032743776";
 
 export const socials = [
-  { id: "instagram", name: "Instagram", href: "https://www.instagram.com/xaesoccer2025/" },
-  { id: "tiktok", name: "TikTok", href: "https://www.tiktok.com/@xaeunitedsoccer2025" },
-  { id: "facebook", name: "Facebook", href: "https://www.facebook.com/share/p/1F8fvYHVqT/" },
+  { id: "facebook", name: "Facebook", handle: "Facebook", href: "https://www.facebook.com/share/p/1F8fvYHVqT/" },
+  { id: "whatsapp", name: "WhatsApp", handle: phoneDisplay, href: whatsappHref },
+  { id: "instagram", name: "Instagram", handle: "@xaesoccer2025", href: "https://www.instagram.com/xaesoccer2025/" },
+  { id: "tiktok", name: "TikTok", handle: "@xaeunitedsoccer2025", href: "https://www.tiktok.com/@xaeunitedsoccer2025" },
 ];
 
 export const campuses = [

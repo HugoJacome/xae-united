@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { WhatsappLogo } from "@phosphor-icons/react";
-import { campuses, career, media, money, whatsappHref } from "../content.js";
+import { FacebookLogo, InstagramLogo, TiktokLogo, WhatsappLogo } from "@phosphor-icons/react";
+import { campuses, career, media, money, socials, whatsappHref } from "../content.js";
 import { tx, useI18n } from "../i18n.jsx";
 
 const ease = "duration-700 ease-[cubic-bezier(0.32,0.72,0,1)]";
@@ -47,6 +47,52 @@ function HeroFrame() {
         </div>
       </div>
     </div>
+  );
+}
+
+const followIcons = {
+  facebook: FacebookLogo,
+  whatsapp: WhatsappLogo,
+  instagram: InstagramLogo,
+  tiktok: TiktokLogo,
+};
+
+const followTones = {
+  facebook: "bg-[#1877F2] text-white",
+  whatsapp: "bg-[#25D366] text-[#06210f]",
+  instagram: "bg-[linear-gradient(145deg,#7b2cbf_0%,#e1306c_46%,#f77737_78%,#fcb045_100%)] text-white",
+  tiktok: "bg-black text-white ring-1 ring-white/15",
+};
+
+function Follow() {
+  const { t } = useI18n();
+
+  return (
+    <section className="mx-auto max-w-6xl px-4 py-16 md:px-6 md:py-24">
+      <h2 className="text-center text-3xl font-semibold uppercase tracking-[0.22em] text-ink sm:text-4xl">{t("followTitle")}</h2>
+      <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        {socials.map((item) => {
+          const Icon = followIcons[item.id];
+          return (
+            <li key={item.id}>
+              <a
+                href={item.href}
+                target="_blank"
+                rel="noreferrer"
+                aria-label={item.handle === item.name ? `${t("followName")}, ${item.name}` : `${item.name}, ${item.handle}`}
+                className={`flex min-h-48 flex-col justify-between rounded-2xl p-5 shadow-[0_18px_40px_-28px_rgba(0,0,0,0.65)] transition duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] hover:-translate-y-1 ${followTones[item.id]}`}
+              >
+                <Icon size={34} weight="fill" aria-hidden="true" />
+                <span>
+                  <span className="block text-sm font-medium">{t("followName")}</span>
+                  <span className="mt-0.5 block text-sm">{item.handle}</span>
+                </span>
+              </a>
+            </li>
+          );
+        })}
+      </ul>
+    </section>
   );
 }
 
@@ -213,6 +259,8 @@ export default function Home() {
           </ol>
         </div>
       </section>
+
+      <Follow />
 
       <section className="mx-auto max-w-6xl px-4 pb-8 md:px-6">
         <div className="flex flex-col items-start justify-between gap-6 rounded-[1.25rem] bg-card px-7 py-10 ring-1 ring-line md:flex-row md:items-center md:px-10">

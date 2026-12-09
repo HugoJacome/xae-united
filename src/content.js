@@ -1,0 +1,286 @@
+export function media(file) {
+  return `${import.meta.env.BASE_URL}media/${file}`;
+}
+
+export const phoneDisplay = "+1 (203) 274-3776";
+export const phoneHref = "tel:+12032743776";
+export const whatsappHref = "https://wa.me/12032743776";
+
+export const campuses = [
+  {
+    id: "stamford",
+    name: "Stamford",
+    fee: 200,
+    winterWhere: { en: "Stamford Mall, floor 7", es: "Mall de Stamford, piso 7" },
+    outdoorWhere: { en: "Scalzi Park", es: "Scalzi Park" },
+    mapsWinter: "https://www.google.com/maps/search/?api=1&query=Stamford+Town+Center+CT",
+    mapsOutdoor: "https://www.google.com/maps/search/?api=1&query=Scalzi+Park+Stamford+CT",
+    winter: [
+      {
+        days: { en: "Wednesday and Friday", es: "Miércoles y viernes" },
+        time: "6:30–8:00 pm",
+      },
+    ],
+    outdoor: [
+      {
+        days: { en: "Monday, Wednesday and Friday", es: "Lunes, miércoles y viernes" },
+        time: "5:00–6:30 pm",
+        who: { en: "Ages 12–18", es: "12 a 18 años" },
+      },
+      {
+        days: { en: "Monday, Wednesday and Friday", es: "Lunes, miércoles y viernes" },
+        time: "6:00–7:30 pm",
+        who: { en: "Ages 3–11", es: "3 a 11 años" },
+      },
+    ],
+  },
+  {
+    id: "danbury",
+    name: "Danbury",
+    fee: 150,
+    winterWhere: { en: "Bethel and El Globo", es: "Bethel y El Globo" },
+    outdoorWhere: { en: "7 Mountainville Ave", es: "7 Mountainville Ave" },
+    mapsWinter: "https://www.google.com/maps/search/?api=1&query=7+Francis+Clarke+Bethel+CT",
+    mapsOutdoor: "https://www.google.com/maps/search/?api=1&query=7+Mountainville+Ave+Danbury+CT",
+    winter: [
+      {
+        days: { en: "Thursday", es: "Jueves" },
+        time: "5:00–6:00 pm",
+        where: { en: "7 Francis Clarke, Bethel", es: "7 Francis Clarke, Bethel" },
+      },
+      {
+        days: { en: "Saturday", es: "Sábado" },
+        time: "4:00–6:00 pm",
+        where: { en: "El Globo", es: "El Globo" },
+      },
+    ],
+    outdoor: [
+      {
+        days: { en: "Monday, Thursday and Saturday", es: "Lunes, jueves y sábado" },
+        time: "5:00–6:30 pm",
+        who: { en: "Ages 12–18", es: "12 a 18 años" },
+      },
+      {
+        days: { en: "Monday, Thursday and Saturday", es: "Lunes, jueves y sábado" },
+        time: "6:00–7:30 pm",
+        who: { en: "Ages 3–11", es: "3 a 11 años" },
+      },
+    ],
+  },
+  {
+    id: "bridgeport",
+    name: "Bridgeport",
+    fee: 150,
+    winterWhere: { en: "29 Trefoil Dr, Trumbull", es: "29 Trefoil Dr, Trumbull" },
+    outdoorWhere: { en: "265 George St", es: "265 George St" },
+    mapsWinter: "https://www.google.com/maps/search/?api=1&query=29+Trefoil+Dr+Trumbull+CT",
+    mapsOutdoor: "https://www.google.com/maps/search/?api=1&query=265+George+St+Bridgeport+CT",
+    winter: [
+      {
+        days: { en: "Tuesday and Thursday", es: "Martes y jueves" },
+        time: "7:30–8:30 pm",
+      },
+    ],
+    outdoor: [
+      {
+        days: { en: "Tuesday and Thursday", es: "Martes y jueves" },
+        time: "5:00–6:30 pm",
+        who: { en: "Ages 12–18", es: "12 a 18 años" },
+      },
+      {
+        days: { en: "Tuesday and Thursday", es: "Martes y jueves" },
+        time: "6:00–7:30 pm",
+        who: { en: "Ages 3–11", es: "3 a 11 años" },
+      },
+      {
+        days: { en: "Saturday", es: "Sábado" },
+        time: "10:00–11:30 am",
+      },
+    ],
+  },
+  {
+    id: "waterbury",
+    name: "Waterbury",
+    fee: 150,
+    winterWhere: { en: "283 Sylvan Ave", es: "283 Sylvan Ave" },
+    outdoorWhere: { en: "Montoe Park", es: "Montoe Park" },
+    mapsWinter: "https://www.google.com/maps/search/?api=1&query=283+Sylvan+Ave+Waterbury+CT",
+    mapsOutdoor: "https://www.google.com/maps/search/?api=1&query=Montoe+Park+Waterbury+CT",
+    winter: [
+      {
+        days: { en: "Monday", es: "Lunes" },
+        time: "7:30–8:30 pm",
+      },
+      {
+        days: { en: "Saturday", es: "Sábado" },
+        time: "12:00–2:00 pm",
+      },
+    ],
+    outdoor: [
+      {
+        days: { en: "Tuesday and Friday", es: "Martes y viernes" },
+        time: "5:00–6:30 pm",
+        who: { en: "Ages 12–18", es: "12 a 18 años" },
+      },
+      {
+        days: { en: "Tuesday and Friday", es: "Martes y viernes" },
+        time: "6:00–7:30 pm",
+        who: { en: "Ages 3–11", es: "3 a 11 años" },
+      },
+      {
+        days: { en: "Saturday", es: "Sábado" },
+        time: "2:00–3:30 pm",
+      },
+    ],
+  },
+  {
+    id: "norwalk",
+    name: "Norwalk",
+    fee: 150,
+    pending: true,
+    winterWhere: { en: "Shared at enrollment", es: "Se confirma al inscribir" },
+    outdoorWhere: { en: "Shared at enrollment", es: "Se confirma al inscribir" },
+    winter: [],
+    outdoor: [],
+  },
+];
+
+export const stages = [
+  {
+    id: "baby",
+    ages: "3–5",
+    image: media("stage-1.jpg"),
+    title: { en: "Baby Soccer", es: "Baby Soccer" },
+    kicker: { en: "First steps", es: "Etapa de iniciación" },
+    text: {
+      en: "Motor development, coordination, balance, recreational games, and the first contacts with the ball.",
+      es: "Desarrollo motriz, coordinación, equilibrio, juegos recreativos y primeros contactos con el balón.",
+    },
+  },
+  {
+    id: "initiation",
+    ages: "6–8",
+    image: media("stage-2.jpg"),
+    title: { en: "Sports initiation", es: "Iniciación deportiva" },
+    kicker: { en: "Discovering soccer", es: "Descubrimiento del fútbol" },
+    text: {
+      en: "Basic ball mastery, dribbling, passing, coordination, technical games, and the fundamentals of the game.",
+      es: "Dominio básico del balón, conducción, pases, coordinación, juegos técnicos y fundamentos del fútbol.",
+    },
+  },
+  {
+    id: "fundamental",
+    ages: "9–11",
+    image: media("stage-3.jpg"),
+    title: { en: "Fundamental formation", es: "Formación fundamental" },
+    kicker: { en: "Technical construction", es: "Construcción técnica" },
+    text: {
+      en: "Oriented control, passing, receiving, dribbling, finishing, player profiles, and tactical fundamentals.",
+      es: "Control orientado, pase, recepción, conducción, definición, perfiles y fundamentos tácticos.",
+    },
+  },
+  {
+    id: "development",
+    ages: "12–14",
+    image: media("stage-4.jpg"),
+    title: { en: "Development and refinement", es: "Desarrollo y perfeccionamiento" },
+    kicker: { en: "Competitive development", es: "Desarrollo competitivo" },
+    text: {
+      en: "Advanced technique, individual and collective tactics, speed, coordinative strength, and decision-making.",
+      es: "Técnica avanzada, táctica individual y colectiva, velocidad, fuerza coordinativa y toma de decisiones.",
+    },
+  },
+  {
+    id: "performance",
+    ages: "15–18",
+    image: media("stage-5.jpg"),
+    title: { en: "High performance and projection", es: "Alto rendimiento y proyección" },
+    kicker: { en: "Preparation for competitive soccer", es: "Preparación para el fútbol competitivo" },
+    text: {
+      en: "Specialized training, physical preparation, advanced tactics, individual performance, and sporting projection.",
+      es: "Entrenamiento especializado, preparación física, táctica avanzada, rendimiento individual y proyección deportiva.",
+    },
+  },
+];
+
+export const career = [
+  { year: "2001", club: "Club Macará", role: { en: "Assistant coach · Serie A", es: "Asistente técnico · Serie A" } },
+  { year: "2012", club: "Club Deportivo Quevedo", role: { en: "Head coach", es: "Director técnico" } },
+  { year: "2014", club: "Club El Globo", role: { en: "Head coach", es: "Director técnico" } },
+  { year: "2015", club: "Club Bolívar", role: { en: "Head coach", es: "Director técnico" } },
+  { year: "2017", club: "Club América", role: { en: "Technical staff", es: "Cuerpo técnico" } },
+  { year: "2017–2019", club: "Club Técnico Universitario", role: { en: "Technical staff · Serie A", es: "Cuerpo técnico · Serie A" } },
+  { year: "", club: "Club LDU Portoviejo", role: { en: "Listed in his coaching pathway", es: "En su trayectoria de formación" } },
+  { year: "2019–2020", club: "Club Olmedo", role: { en: "Head coach · Serie B", es: "Director técnico · Serie B" } },
+  { year: "2022", club: "Club Fortecalza", role: { en: "Head coach", es: "Director técnico" } },
+];
+
+export const plans = [
+  {
+    id: "plan-a",
+    price: 300,
+    name: { en: "Plan A", es: "Plan A" },
+    points: [
+      { en: "1 month of training", es: "1 mes de entrenamiento" },
+      { en: "2 full uniforms", es: "2 uniformes completos" },
+      { en: "Insurance and tournaments", es: "Seguro y torneos" },
+    ],
+  },
+  {
+    id: "plan-b",
+    price: 400,
+    featured: true,
+    name: { en: "Plan B", es: "Plan B" },
+    points: [
+      { en: "3 months of training", es: "3 meses de entrenamiento" },
+      { en: "2 training uniforms", es: "2 uniformes de entrenamiento" },
+      { en: "Insurance and tournaments", es: "Seguro y torneos" },
+    ],
+  },
+];
+
+export const gear = [
+  { id: "uniform", image: media("gear-uniform.jpg"), name: { en: "Sky blue uniform", es: "Uniforme celeste" } },
+  { id: "suit", image: media("gear-suit.jpg"), name: { en: "Training suit", es: "Conjunto de entrenamiento" } },
+  { id: "jacket", image: media("gear-jacket.jpg"), name: { en: "3/4 winter jacket", es: "Chaqueta 3/4 de invierno" } },
+  { id: "bag", image: media("gear-bag.jpg"), name: { en: "Official backpack", es: "Mochila oficial" } },
+  { id: "beanie", image: media("gear-beanie.jpg"), name: { en: "Winter beanie", es: "Gorro de invierno" } },
+  { id: "guards", image: media("gear-guards.jpg"), name: { en: "Shin guards", es: "Espinilleras" } },
+];
+
+export function categoryForAge(age) {
+  const bands = [
+    [3, 5, { en: "3–5 years", es: "3 a 5 años" }, { en: "Baby Soccer", es: "Baby Soccer" }],
+    [6, 8, { en: "6–8 years", es: "6 a 8 años" }, { en: "Sports initiation", es: "Iniciación deportiva" }],
+    [9, 11, { en: "9–11 years", es: "9 a 11 años" }, { en: "Fundamental formation", es: "Formación fundamental" }],
+    [12, 14, { en: "12–14 years", es: "12 a 14 años" }, { en: "Development", es: "Desarrollo y perfeccionamiento" }],
+    [15, 18, { en: "15–18 years", es: "15 a 18 años" }, { en: "High performance", es: "Alto rendimiento y proyección" }],
+  ];
+  return bands.find(([min, max]) => age >= min && age <= max) || null;
+}
+
+export function ageFromDob(iso) {
+  if (!iso) return null;
+  const dob = new Date(`${iso}T00:00:00`);
+  if (Number.isNaN(dob.getTime())) return null;
+  const today = new Date();
+  let age = today.getFullYear() - dob.getFullYear();
+  const month = today.getMonth() - dob.getMonth();
+  if (month < 0 || (month === 0 && today.getDate() < dob.getDate())) age -= 1;
+  return age;
+}
+
+export function formatDob(iso, lang) {
+  if (!iso) return "";
+  const [year, month, day] = iso.split("-");
+  if (!year || !month || !day) return iso;
+  return lang === "es" ? `${day}/${month}/${year}` : `${month}/${day}/${year}`;
+}
+
+export function money(amount) {
+  return new Intl.NumberFormat("en-US", {
+    style: "currency",
+    currency: "USD",
+    maximumFractionDigits: 0,
+  }).format(amount);
+}

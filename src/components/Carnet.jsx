@@ -27,7 +27,7 @@ export default function Carnet({ player }) {
       <div className="overflow-hidden rounded-[1.25rem] bg-gradient-to-br from-[#e5f1fb] via-white to-[#fff1e8] p-5 text-[#12243c] md:p-7">
         <div className="flex items-start justify-between gap-4">
           <div className="flex items-center gap-3">
-            <img src={media("logo.png")} alt="" className="h-14 w-14 object-contain" />
+            <img src={media("logo-mark.png")} alt="" className="h-12 w-auto max-w-none object-contain" />
             <div>
               <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#c2410c]">{t("cardKicker")}</p>
               <p className="text-lg font-semibold tracking-tight">XAE United</p>

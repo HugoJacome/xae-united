@@ -53,9 +53,13 @@ export default function Layout() {
       </div>
 
       <header className="fixed inset-x-0 top-0 z-30 border-b border-white/10 bg-[#07111e]/95 backdrop-blur-xl">
-        <div className="mx-auto flex h-20 max-w-6xl items-center gap-3 px-4 md:px-6">
-          <Link to="/" aria-label="XAE United" className="flex shrink-0 items-center">
-            <img src={media("logo.png")} alt="" className="h-16 w-16 max-w-none shrink-0 object-contain" />
+        <div className="mx-auto flex h-16 max-w-6xl items-center gap-3 px-4 md:px-6">
+          <Link to="/" className="flex shrink-0 items-center gap-2.5">
+            <img src={media("logo-mark.png")} alt="" className="h-11 w-auto max-w-none shrink-0 object-contain" />
+            <span className="hidden leading-none sm:block">
+              <span className="block text-[13px] font-semibold tracking-[0.12em]">XAE UNITED</span>
+              <span className="mt-1 block text-[10px] font-medium tracking-[0.18em] text-white/55">SOCCER ACADEMY</span>
+            </span>
           </Link>
 
           <nav className="ml-6 hidden items-center gap-1 lg:flex" aria-label="Primary">
@@ -147,9 +151,12 @@ export default function Layout() {
 
       <footer className="mt-16 border-t border-white/10">
         <div className="mx-auto grid max-w-6xl gap-8 px-4 py-10 md:grid-cols-3 md:px-6">
-          <div className="flex items-center gap-4">
-            <img src={media("logo.png")} alt="XAE United" className="h-28 w-28 max-w-none shrink-0 object-contain" />
-            <p className="max-w-[10rem] text-sm leading-snug text-white/60">{t("footerTag")}</p>
+          <div className="flex items-center gap-3">
+            <img src={media("logo-mark.png")} alt="" className="h-16 w-auto max-w-none shrink-0 object-contain" />
+            <div>
+              <p className="font-semibold tracking-[0.08em]">XAE UNITED</p>
+              <p className="text-sm text-white/60">{t("footerTag")}</p>
+            </div>
           </div>
           <div>
             <p className="text-xs font-semibold uppercase tracking-[0.16em] text-ember">{t("explore")}</p>

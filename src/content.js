@@ -226,6 +226,48 @@ export const plans = [
   },
 ];
 
+export const pillars = [
+  {
+    title: { en: "Technical", es: "Técnico" },
+    text: { en: "Ball mastery and the skills of the game.", es: "Dominio del balón y los fundamentos del juego." },
+  },
+  {
+    title: { en: "Tactical", es: "Táctico" },
+    text: { en: "Reading the game and deciding with the team.", es: "Lectura del juego y decisión junto al equipo." },
+  },
+  {
+    title: { en: "Physical", es: "Físico" },
+    text: { en: "A body prepared for training and competition.", es: "Un cuerpo preparado para el entrenamiento y la competencia." },
+  },
+  {
+    title: { en: "Mental", es: "Mental" },
+    text: { en: "Concentration, character, and confidence.", es: "Concentración, carácter y confianza." },
+  },
+  {
+    title: { en: "Sporting projection", es: "Proyección deportiva" },
+    text: { en: "A path toward competitive soccer.", es: "Un camino hacia el fútbol competitivo." },
+  },
+];
+
+export const practices = [
+  {
+    title: { en: "Individual evaluations", es: "Evaluaciones individuales" },
+    text: { en: "Each player is assessed, and their progress is followed.", es: "Cada jugador se evalúa y su progreso se sigue de cerca." },
+  },
+  {
+    title: { en: "Personalized training", es: "Entrenamientos personalizados" },
+    text: { en: "The work is shaped around the player’s needs and goals.", es: "El trabajo se ajusta a las necesidades y los objetivos del jugador." },
+  },
+  {
+    title: { en: "Competitive soccer", es: "Fútbol competitivo" },
+    text: { en: "Formation is aimed at players who want to compete.", es: "La formación apunta a quien quiere competir." },
+  },
+  {
+    title: { en: "Starting from zero", es: "Desde cero" },
+    text: { en: "Players taking their first steps are welcome.", es: "Quienes dan sus primeros pasos también son bienvenidos." },
+  },
+];
+
 export const values = [
   {
     title: { en: "Leadership", es: "Liderazgo" },

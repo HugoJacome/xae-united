@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { FacebookLogo, InstagramLogo, TiktokLogo, WhatsappLogo } from "@phosphor-icons/react";
-import { campuses, media, money, socials, values, whatsappHref } from "../content.js";
+import { campuses, media, money, pillars, practices, socials, values, whatsappHref } from "../content.js";
 import { tx, useI18n } from "../i18n.jsx";
 
 const ease = "duration-700 ease-[cubic-bezier(0.32,0.72,0,1)]";
@@ -123,9 +123,10 @@ export default function Home() {
       <section className="mx-auto grid min-h-[100dvh] max-w-6xl items-center gap-8 px-4 pb-8 pt-24 md:px-6 lg:grid-cols-12 lg:gap-10">
         <div className="lg:col-span-5">
           <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-sky">{t("heroEyebrow")}</p>
+          <p className="mt-2 text-sm font-semibold uppercase tracking-[0.18em] text-ember">{t("footerTag")}</p>
           <h1 className="mt-3 max-w-xl text-5xl font-semibold leading-[1.05] tracking-tight text-ink sm:text-6xl">
-            {t("heroTitleA")}{" "}
-            <span className="italic text-ember">{t("heroTitleB")}</span>
+            {t("heroTitleA")}
+            <span className="mt-1 block italic text-ember">{t("heroTitleB")}</span>
           </h1>
           <p className="mt-4 max-w-md text-base leading-relaxed text-muted">{t("heroSub")}</p>
           <div className="mt-6 flex flex-wrap items-center gap-3">
@@ -156,6 +157,31 @@ export default function Home() {
             </li>
           ))}
         </ul>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-4 py-16 md:px-6 md:py-24">
+        <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-sky">{t("methodEyebrow")}</p>
+        <h2 className="mt-3 max-w-3xl text-4xl font-semibold tracking-tight md:text-5xl">{t("methodTitle")}</h2>
+        <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted">{t("methodLead")}</p>
+        <ul className="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
+          {pillars.map((item) => (
+            <li key={item.title.en} className="rounded-2xl bg-card px-4 py-5 ring-1 ring-white/10">
+              <h3 className="text-base font-semibold text-ember">{tx(item.title, lang)}</h3>
+              <p className="mt-2 text-sm leading-relaxed text-muted">{tx(item.text, lang)}</p>
+            </li>
+          ))}
+        </ul>
+        <ul className="mt-4 grid gap-3 md:grid-cols-2">
+          {practices.map((item) => (
+            <li key={item.title.en} className="rounded-2xl border border-white/10 px-5 py-4">
+              <h3 className="text-base font-semibold">{tx(item.title, lang)}</h3>
+              <p className="mt-1 text-sm leading-relaxed text-muted">{tx(item.text, lang)}</p>
+            </li>
+          ))}
+        </ul>
+        <Link to="/pathways" className="mt-6 inline-flex text-sm font-semibold text-ember underline decoration-ember/40 underline-offset-4">
+          {t("viewPathways")}
+        </Link>
       </section>
 
       <section className="mx-auto max-w-6xl px-4 py-24 md:px-6 md:py-28">
@@ -245,7 +271,9 @@ export default function Home() {
         <div className="lg:col-span-7">
           <h2 className="text-4xl font-semibold tracking-tight">Xavier Aguirre S.</h2>
           <p className="mt-2 text-base font-medium text-sky">{t("coachRole")}</p>
-          <p className="mt-5 max-w-xl text-base leading-relaxed text-muted">{t("coachTen")}</p>
+          <p className="mt-3 text-sm font-semibold uppercase tracking-[0.14em] text-ember">{t("coachLicense")}</p>
+          <p className="mt-5 max-w-xl text-base leading-relaxed text-muted">{t("coachBody")}</p>
+          <p className="mt-4 max-w-xl text-base leading-relaxed text-muted">{t("coachTen")}</p>
           <a
             href={whatsappHref}
             target="_blank"

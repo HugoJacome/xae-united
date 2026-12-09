@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { FacebookLogo, InstagramLogo, TiktokLogo, WhatsappLogo } from "@phosphor-icons/react";
-import { campuses, media, money, socials, whatsappHref } from "../content.js";
+import { campuses, media, money, socials, values, whatsappHref } from "../content.js";
 import { tx, useI18n } from "../i18n.jsx";
 
 const ease = "duration-700 ease-[cubic-bezier(0.32,0.72,0,1)]";
@@ -212,7 +212,30 @@ export default function Home() {
         </ul>
       </section>
 
-      <section className="mx-auto grid max-w-6xl items-start gap-10 px-4 py-24 md:px-6 md:py-28 lg:grid-cols-12">
+      <section className="mx-auto grid max-w-6xl gap-4 px-4 md:grid-cols-2 md:px-6">
+        <article className="rounded-[1.25rem] bg-card px-7 py-10 md:px-10 md:py-14">
+          <h2 className="text-3xl font-semibold tracking-tight">{t("brandTitle")}</h2>
+          <p className="mt-5 max-w-xl text-lg leading-snug text-ink">{t("brandBody")}</p>
+        </article>
+        <article className="rounded-[1.25rem] bg-navy px-7 py-10 text-white md:px-10 md:py-14">
+          <h2 className="text-3xl font-semibold tracking-tight">{t("visionTitle")}</h2>
+          <p className="mt-5 max-w-xl text-lg leading-snug text-white/90">{t("visionBody")}</p>
+        </article>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-4 py-16 md:px-6 md:py-20">
+        <h2 className="text-3xl font-semibold tracking-tight">{t("valuesTitle")}</h2>
+        <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+          {values.map((item) => (
+            <li key={item.title.en} className="rounded-[1.15rem] bg-card px-5 py-6 ring-1 ring-line">
+              <h3 className="text-sm font-semibold uppercase tracking-[0.12em] text-sky">{tx(item.title, lang)}</h3>
+              <p className="mt-3 text-sm leading-relaxed text-muted">{tx(item.text, lang)}</p>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section className="mx-auto grid max-w-6xl items-start gap-10 px-4 py-8 md:px-6 md:py-12 lg:grid-cols-12">
         <div className="lg:col-span-5">
           <div className="relative mx-auto max-w-md">
             <img src={media("xavier.jpg")} alt="" className="absolute inset-4 scale-105 rounded-[1.5rem] opacity-70 blur-2xl" />

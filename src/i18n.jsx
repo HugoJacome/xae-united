@@ -17,9 +17,9 @@ const copy = {
     heroTitleB: "limits.",
     heroSub: "A permanent soccer academy in Connecticut for players ages 3 to 18.",
     viewPathways: "View pathways",
-    heroAlt1: "XAE United players in the light blue uniform on the field",
-    heroAlt2: "Academy players in the light blue uniform indoors",
-    heroAlt3: "Academy players in the light blue uniform on the grass",
+    heroAlt1: "XAE United team in light blue uniforms on the grass",
+    heroAlt2: "Academy team lined up in light blue uniforms",
+    heroAlt3: "Three academy players in the light blue uniform",
     photoN: "Show photo",
     factAges: "Ages 3–18",
     factCampuses: "4 campuses",
@@ -32,12 +32,13 @@ const copy = {
     hoursOutdoorNote: "March to October · open fields",
     onRequest: "Schedule confirmed at enrollment",
     perMonth: "/ month",
-    missionTitle: "Mission",
-    missionBody:
-      "We form players from the first touch of the ball with a complete method: technical, tactical, physical, and mental. Training stays close to home, in a permanent academy in the United States.",
+    brandTitle: "The brand",
+    brandBody:
+      "The brand comes from the Aguirre family (Xavier, Andrea, Emmy), with more than 20 years in professional soccer, and with their father Xavier Aguirre as founder of the academy. From that idea came the name X.A.E, using as its main image an illustration of its founder, Xavier Aguirre, during a professional match.",
     visionTitle: "Vision",
     visionBody:
-      "To be the nursery where Connecticut players grow an international path, from recreational first steps to competitive projection.",
+      "In the short, medium, and long term we aim to form healthy, happy students, offering them respect and care in an environment where family comes first for us.",
+    valuesTitle: "Values",
     coachRole: "Sporting director",
     coachBody:
       "Xavier Aguirre S. directs XAE United. His method covers technique, tactics, physical work, and the mental side of the game, from formation soccer through high performance.",
@@ -185,9 +186,9 @@ const copy = {
     heroTitleB: "límites.",
     heroSub: "Academia permanente en Connecticut para jugadores de 3 a 18 años.",
     viewPathways: "Ver etapas",
-    heroAlt1: "Jugadores de XAE United con el uniforme celeste en la cancha",
-    heroAlt2: "Jugadoras de la academia con el uniforme celeste bajo techo",
-    heroAlt3: "Jugadores de la academia con el uniforme celeste sobre el césped",
+    heroAlt1: "Equipo de XAE United con el uniforme celeste sobre el césped",
+    heroAlt2: "Equipo de la academia formado con el uniforme celeste",
+    heroAlt3: "Tres jugadoras de la academia con el uniforme celeste",
     photoN: "Ver foto",
     factAges: "3 a 18 años",
     factCampuses: "4 sedes",
@@ -200,12 +201,13 @@ const copy = {
     hoursOutdoorNote: "Marzo a octubre · campos abiertos",
     onRequest: "Horario confirmado al inscribirse",
     perMonth: "/ mes",
-    missionTitle: "Misión",
-    missionBody:
-      "Formamos jugadores desde el primer contacto con el balón, con un método integral: técnico, táctico, físico y mental. El entrenamiento queda cerca de casa, en una academia permanente en Estados Unidos.",
+    brandTitle: "La marca",
+    brandBody:
+      "La marca nace de la unión de la familia Aguirre (Xavier, Andrea, Emmy), la cual lleva más de 20 años en el mundo profesional del fútbol, con su padre Xavier Aguirre como fundador de la academia. En base a este concepto fue creado el nombre X.A.E, usando como imagen principal una ilustración de su fundador, Xavier Aguirre, durante un encuentro de fútbol profesional.",
     visionTitle: "Visión",
     visionBody:
-      "Ser el semillero donde los jugadores de Connecticut construyen un camino internacional, de los primeros pasos recreativos a la proyección competitiva.",
+      "A corto, mediano y largo plazo buscamos formar alumnos sanos y alegres, brindándoles respeto y cariño mediante un ambiente donde el concepto de la familia es primordial para nosotros.",
+    valuesTitle: "Valores",
     coachRole: "Director deportivo",
     coachBody:
       "Xavier Aguirre S. dirige XAE United. Su método cubre la técnica, la táctica, el trabajo físico y el lado mental del juego, del fútbol formativo al alto rendimiento.",

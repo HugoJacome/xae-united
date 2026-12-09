@@ -226,6 +226,29 @@ export const plans = [
   },
 ];
 
+export const values = [
+  {
+    title: { en: "Leadership", es: "Liderazgo" },
+    text: { en: "Initiative to reach defined goals and to make decisions.", es: "Iniciativa para el logro de metas definidas y toma de decisiones." },
+  },
+  {
+    title: { en: "Teamwork", es: "Trabajo en equipo" },
+    text: { en: "Team tactics, shared goals, and fellowship.", es: "Táctica de equipo, definición de objetivos comunes y compañerismo." },
+  },
+  {
+    title: { en: "Effort", es: "Esfuerzo" },
+    text: { en: "Perseverance, discipline, and the drive to improve.", es: "Perseverancia, disciplina y superación." },
+  },
+  {
+    title: { en: "Self-control", es: "Autocontrol" },
+    text: { en: "Learning to handle emotions and to build confidence.", es: "Enseñanza en el manejo de emociones y confianza." },
+  },
+  {
+    title: { en: "Respect", es: "Respeto" },
+    text: { en: "Empathy is the key point.", es: "Empatía, punto clave." },
+  },
+];
+
 export function planPrice(plan, campusId) {
   if (!plan.prices) return plan.price;
   return campusId === "stamford" ? plan.prices.stamford : plan.prices.other;
@@ -233,6 +256,10 @@ export function planPrice(plan, campusId) {
 
 export const gear = [
   { id: "uniform", image: media("gear-uniform.jpg"), name: { en: "Sky blue uniform", es: "Uniforme celeste" } },
+  { id: "hoodie", image: media("gear-hoodie.jpg"), name: { en: "Sky blue hoodie", es: "Buso celeste" } },
+  { id: "cap-sky", image: media("gear-cap-sky.jpg"), name: { en: "Sky blue cap", es: "Gorra celeste" } },
+  { id: "cap-navy", image: media("gear-cap-navy.jpg"), name: { en: "Navy cap", es: "Gorra azul" } },
+  { id: "cap-white", image: media("gear-cap-white.jpg"), name: { en: "White cap", es: "Gorra blanca" } },
   { id: "suit", image: media("gear-suit.jpg"), name: { en: "Training suit", es: "Conjunto de entrenamiento" } },
   { id: "jacket", image: media("gear-jacket.jpg"), name: { en: "3/4 winter jacket", es: "Chaqueta 3/4 de invierno" } },
   { id: "bag", image: media("gear-bag.jpg"), name: { en: "Official backpack", es: "Mochila oficial" } },

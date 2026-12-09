@@ -120,7 +120,7 @@ export default function Home() {
 
   return (
     <>
-      <section className="mx-auto grid min-h-[100dvh] max-w-6xl items-center gap-8 px-4 pb-8 pt-28 md:px-6 lg:grid-cols-12 lg:gap-10">
+      <section className="mx-auto grid min-h-[100dvh] max-w-6xl items-center gap-8 px-4 pb-8 pt-24 md:px-6 lg:grid-cols-12 lg:gap-10">
         <div className="lg:col-span-5">
           <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-sky">{t("heroEyebrow")}</p>
           <h1 className="mt-3 max-w-xl text-5xl font-semibold leading-[1.05] tracking-tight text-ink sm:text-6xl">

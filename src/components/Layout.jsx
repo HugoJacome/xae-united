@@ -1,11 +1,43 @@
 import { useEffect, useState } from "react";
 import { Link, NavLink, Outlet, useLocation } from "react-router-dom";
-import { List, ShoppingBag, User, WhatsappLogo, X } from "@phosphor-icons/react";
-import { media, phoneDisplay, phoneHref, whatsappHref } from "../content.js";
+import { FacebookLogo, InstagramLogo, List, ShoppingBag, TiktokLogo, User, WhatsappLogo, X } from "@phosphor-icons/react";
+import { media, phoneDisplay, phoneHref, socials, whatsappHref } from "../content.js";
 import { useI18n } from "../i18n.jsx";
 import { useAcademy } from "../state.jsx";
 
 const ease = "duration-500 ease-[cubic-bezier(0.32,0.72,0,1)]";
+
+const socialIcons = {
+  instagram: InstagramLogo,
+  tiktok: TiktokLogo,
+  facebook: FacebookLogo,
+};
+
+function SocialLinks({ compact = false, className = "" }) {
+  return (
+    <div className={`flex items-center gap-2 ${className}`}>
+      {socials.map((item) => {
+        const Icon = socialIcons[item.id];
+        return (
+          <a
+            key={item.id}
+            href={item.href}
+            target="_blank"
+            rel="noreferrer"
+            aria-label={item.name}
+            className={
+              compact
+                ? "grid h-9 w-9 place-items-center rounded-md text-sky hover:bg-white/10 hover:text-white"
+                : "grid h-9 w-9 place-items-center rounded-full text-sky ring-1 ring-sky/40 transition duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] hover:bg-ember hover:text-white hover:ring-ember"
+            }
+          >
+            <Icon size={18} weight="fill" aria-hidden="true" />
+          </a>
+        );
+      })}
+    </div>
+  );
+}
 
 function EnrollLink() {
   const { t } = useI18n();
@@ -58,7 +90,7 @@ export default function Layout() {
             <img src={media("logo-mark.png")} alt="" className="h-11 w-auto max-w-none shrink-0 object-contain" />
             <span className="hidden leading-none sm:block">
               <span className="block text-[13px] font-semibold tracking-[0.12em]">XAE UNITED</span>
-              <span className="mt-1 block text-[10px] font-medium tracking-[0.18em] text-white/55">SOCCER ACADEMY</span>
+              <span className="mt-1 block text-[10px] font-medium tracking-[0.18em] text-sky">SOCCER ACADEMY</span>
             </span>
           </Link>
 
@@ -78,6 +110,7 @@ export default function Layout() {
           </nav>
 
           <div className="ml-auto flex items-center gap-1.5">
+            <SocialLinks compact className="mr-1 hidden lg:flex" />
             <div className="mr-1 hidden items-center gap-1 text-xs font-semibold sm:flex" role="group" aria-label="Language">
               {["en", "es"].map((code, index) => (
                 <span key={code} className="flex items-center gap-1">
@@ -127,7 +160,8 @@ export default function Layout() {
                 {label}
               </NavLink>
             ))}
-            <div className="mt-6 flex items-center gap-4">
+            <div className="mt-6 flex flex-wrap items-center gap-4">
+              <SocialLinks />
               <EnrollLink />
               <div className="flex items-center gap-2 text-sm font-semibold" role="group" aria-label="Language">
                 {["en", "es"].map((code) => (
@@ -151,11 +185,17 @@ export default function Layout() {
 
       <footer className="mt-16 border-t border-white/10">
         <div className="mx-auto grid max-w-6xl gap-8 px-4 py-10 md:grid-cols-3 md:px-6">
-          <div className="flex items-center gap-3">
-            <img src={media("logo-mark.png")} alt="" className="h-16 w-auto max-w-none shrink-0 object-contain" />
-            <div>
-              <p className="font-semibold tracking-[0.08em]">XAE UNITED</p>
-              <p className="text-sm text-white/60">{t("footerTag")}</p>
+          <div>
+            <div className="flex items-center gap-3">
+              <img src={media("logo-mark.png")} alt="" className="h-16 w-auto max-w-none shrink-0 object-contain" />
+              <div>
+                <p className="font-semibold tracking-[0.08em]">XAE UNITED</p>
+                <p className="text-sm text-sky/80">{t("footerTag")}</p>
+              </div>
+            </div>
+            <p className="mt-4 text-xs font-semibold uppercase tracking-[0.16em] text-ember">{t("social")}</p>
+            <div className="mt-3">
+              <SocialLinks />
             </div>
           </div>
           <div>

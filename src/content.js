@@ -6,6 +6,12 @@ export const phoneDisplay = "+1 (203) 274-3776";
 export const phoneHref = "tel:+12032743776";
 export const whatsappHref = "https://wa.me/12032743776";
 
+export const socials = [
+  { id: "instagram", name: "Instagram", href: "https://www.instagram.com/xaesoccer2025/" },
+  { id: "tiktok", name: "TikTok", href: "https://www.tiktok.com/@xaeunitedsoccer2025" },
+  { id: "facebook", name: "Facebook", href: "https://www.facebook.com/share/p/1F8fvYHVqT/" },
+];
+
 export const campuses = [
   {
     id: "stamford",

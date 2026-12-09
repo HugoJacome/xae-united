@@ -42,7 +42,7 @@ export default function Checkout() {
         <div className="mt-10 max-w-lg rounded-[1.25rem] bg-card p-8 ring-1 ring-line">
           <h2 className="text-2xl font-semibold">{t("emptyTitle")}</h2>
           <p className="mt-2 text-muted">{t("emptyBody")}</p>
-          <Link to="/shop" className="mt-5 inline-flex rounded-full bg-ember px-5 py-3 text-sm font-semibold text-white">
+          <Link to="/shop" className="mt-5 inline-flex rounded-full bg-ember px-5 py-3 text-sm font-semibold text-black">
             {t("shop")}
           </Link>
         </div>
@@ -100,7 +100,7 @@ export default function Checkout() {
               {error ? <p className="mt-3 text-sm text-[#ffb4b4]">{error}</p> : null}
               <button
                 type="submit"
-                className="mt-5 rounded-full bg-ember px-5 py-3 text-sm font-semibold text-white transition duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] hover:bg-[#b83b0d] active:scale-[0.98]"
+                className="mt-5 rounded-full bg-ember px-5 py-3 text-sm font-semibold text-black transition duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] hover:bg-[#b83b0d] active:scale-[0.98]"
               >
                 {t("placeOrder")}
               </button>

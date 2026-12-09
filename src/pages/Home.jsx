@@ -120,7 +120,7 @@ export default function Home() {
 
   return (
     <>
-      <section className="mx-auto grid min-h-[100dvh] max-w-6xl items-center gap-8 px-4 pb-8 pt-24 md:px-6 lg:grid-cols-12 lg:gap-10">
+      <section className="mx-auto grid min-h-[100dvh] max-w-6xl items-center gap-8 px-4 pb-8 pt-28 md:px-6 lg:grid-cols-12 lg:gap-10">
         <div className="lg:col-span-5">
           <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-sky">{t("heroEyebrow")}</p>
           <h1 className="mt-3 max-w-xl text-5xl font-semibold leading-[1.05] tracking-tight text-ink sm:text-6xl">
@@ -131,7 +131,7 @@ export default function Home() {
           <div className="mt-6 flex flex-wrap items-center gap-3">
             <Link
               to="/shop"
-              className="inline-flex items-center rounded-md bg-ember px-5 py-3 text-sm font-semibold text-white transition duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] hover:bg-[#b83b0d] active:scale-[0.98]"
+              className="inline-flex items-center rounded-md bg-ember px-5 py-3 text-sm font-semibold text-black transition duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] hover:bg-[#b83b0d] active:scale-[0.98]"
             >
               {t("enroll")}
             </Link>
@@ -148,7 +148,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="bg-ember text-white">
+      <section className="bg-ember text-black">
         <ul className="mx-auto grid max-w-6xl sm:grid-cols-3">
           {[t("factAges"), t("factCampuses"), t("factPlace")].map((fact) => (
             <li key={fact} className="px-5 py-4 text-center text-sm font-bold uppercase tracking-[0.14em]">
@@ -179,7 +179,7 @@ export default function Home() {
                 type="button"
                 aria-pressed={season === id}
                 onClick={() => setSeason(id)}
-                className={`rounded-full px-4 py-2 text-sm font-semibold transition duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] ${season === id ? "bg-ember text-white" : "text-muted"}`}
+                className={`rounded-full px-4 py-2 text-sm font-semibold transition duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] ${season === id ? "bg-ember text-black" : "text-muted"}`}
               >
                 {label}
               </button>
@@ -270,7 +270,7 @@ export default function Home() {
           </div>
           <Link
             to="/shop"
-            className="inline-flex items-center rounded-md bg-ember px-5 py-3 text-sm font-semibold text-white transition duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] hover:bg-[#b83b0d] active:scale-[0.98]"
+            className="inline-flex items-center rounded-md bg-ember px-5 py-3 text-sm font-semibold text-black transition duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] hover:bg-[#b83b0d] active:scale-[0.98]"
           >
             {t("enroll")}
           </Link>

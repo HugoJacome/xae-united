@@ -27,13 +27,13 @@ export default function Carnet({ player }) {
       <div className="overflow-hidden rounded-[1.25rem] bg-gradient-to-br from-[#e5f1fb] via-white to-[#fff1e8] p-5 text-[#12243c] md:p-7">
         <div className="flex items-start justify-between gap-4">
           <div className="flex items-center gap-3">
-            <img src={media("logo-brand.png")} alt="" className="h-16 w-auto max-w-none object-contain" />
+            <img src={media("logo-oficial.png")} alt="" className="h-20 w-auto max-w-none object-contain" />
             <div>
-              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#c2410c]">{t("cardKicker")}</p>
+              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#12243c]">{t("cardKicker")}</p>
               <p className="text-lg font-semibold tracking-tight">XAE United</p>
             </div>
           </div>
-          <p className="text-right text-xs font-semibold text-ember">3–18</p>
+          <p className="text-right text-xs font-semibold text-[#12243c]">3–18</p>
         </div>
 
         <div className="mt-6 grid gap-5 sm:grid-cols-[9.5rem_1fr] sm:items-center">
@@ -47,7 +47,7 @@ export default function Carnet({ player }) {
           <dl className="grid gap-3 text-sm">
             <div>
               <dt className="text-[#4d627c]">{t("playerCode")}</dt>
-              <dd className="text-base font-semibold tracking-wide text-ember">{player.code}</dd>
+              <dd className="text-base font-semibold tracking-wide text-[#12243c]">{player.code}</dd>
             </div>
             <div>
               <dt className="text-[#4d627c]">{t("fullName")}</dt>

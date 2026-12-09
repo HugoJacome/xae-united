@@ -65,7 +65,7 @@ export default function LoginPanel() {
       {error ? <p className="mt-3 text-sm text-[#ffb4b4]">{error}</p> : null}
       <button
         type="submit"
-        className="mt-4 rounded-md bg-ember px-5 py-3 text-sm font-semibold text-white transition duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] hover:bg-[#b83b0d] active:scale-[0.98]"
+        className="mt-4 rounded-md bg-ember px-5 py-3 text-sm font-semibold text-black transition duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] hover:bg-[#b83b0d] active:scale-[0.98]"
       >
         {t("signIn")}
       </button>

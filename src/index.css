@@ -7,8 +7,8 @@
   --color-paper: #07111e;
   --color-card: #12263f;
   --color-navy: #16375c;
-  --color-ember: #d04612;
-  --color-sky: #8ec8f0;
+  --color-ember: #ec651a;
+  --color-sky: #789dcc;
   --color-line: #2c415f;
 }
 
@@ -26,12 +26,12 @@ body {
 }
 
 ::selection {
-  background: #f15a24;
-  color: #fff;
+  background: #ec651a;
+  color: #000;
 }
 
 :focus-visible {
-  outline: 2px solid #f15a24;
+  outline: 2px solid #ec651a;
   outline-offset: 3px;
 }
 

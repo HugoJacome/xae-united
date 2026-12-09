@@ -22,7 +22,7 @@ function Field({ label, error, children }) {
 function Choice({ name, value, current, onChange, label }) {
   const on = current === value;
   return (
-    <label className={`cursor-pointer rounded-full px-3 py-2 text-sm ring-1 ${on ? "bg-ember text-white ring-ember" : "bg-paper text-ink ring-line"}`}>
+    <label className={`cursor-pointer rounded-full px-3 py-2 text-sm ring-1 ${on ? "bg-ember text-black ring-ember" : "bg-paper text-ink ring-line"}`}>
       <input className="sr-only" type="radio" name={name} value={value} checked={on} onChange={() => onChange(value)} />
       {label}
     </label>
@@ -417,7 +417,7 @@ function Registration() {
 
       <button
         type="submit"
-        className="w-fit rounded-full bg-ember px-6 py-3 text-sm font-semibold text-white transition duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] hover:bg-[#b83b0d] active:scale-[0.98]"
+        className="w-fit rounded-full bg-ember px-6 py-3 text-sm font-semibold text-black transition duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] hover:bg-[#b83b0d] active:scale-[0.98]"
       >
         {t("submitForm")}
       </button>

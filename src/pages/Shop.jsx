@@ -35,7 +35,7 @@ export default function Shop() {
             <ul className="mt-5 space-y-2">
               {plan.points.map((point) => (
                 <li key={point.en} className="flex items-start gap-2 text-sm leading-relaxed">
-                  <Check size={16} weight="bold" className={plan.featured ? "mt-0.5 text-[#f0b79a]" : "mt-0.5 text-ember"} aria-hidden="true" />
+                  <Check size={16} weight="bold" className={plan.featured ? "mt-0.5 text-white" : "mt-0.5 text-ember"} aria-hidden="true" />
                   <span className={plan.featured ? "text-white/85" : "text-muted"}>{tx(point, lang)}</span>
                 </li>
               ))}
@@ -49,7 +49,7 @@ export default function Shop() {
                   name: plan.name,
                 })
               }
-              className={`mt-6 rounded-full px-5 py-3 text-sm font-semibold transition duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] active:scale-[0.98] ${plan.featured ? "bg-white text-[#12243c]" : "bg-ember text-white hover:bg-[#b83b0d]"}`}
+              className={`mt-6 rounded-full px-5 py-3 text-sm font-semibold transition duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] active:scale-[0.98] ${plan.featured ? "bg-white text-[#12243c]" : "bg-ember text-black hover:bg-[#b83b0d]"}`}
             >
               {added === plan.id ? t("added") : t("add")}
             </button>

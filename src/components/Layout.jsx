@@ -29,7 +29,7 @@ function SocialLinks({ compact = false, className = "" }) {
             className={
               compact
                 ? "grid h-9 w-9 place-items-center rounded-md text-sky hover:bg-white/10 hover:text-white"
-                : "grid h-9 w-9 place-items-center rounded-full text-sky ring-1 ring-sky/40 transition duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] hover:bg-ember hover:text-white hover:ring-ember"
+                : "grid h-9 w-9 place-items-center rounded-full text-sky ring-1 ring-sky/40 transition duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] hover:bg-ember hover:text-black hover:ring-ember"
             }
           >
             <Icon size={18} weight="fill" aria-hidden="true" />
@@ -45,7 +45,7 @@ function EnrollLink() {
   return (
     <Link
       to="/shop"
-      className={`inline-flex items-center rounded-md bg-ember px-4 py-2 text-sm font-semibold text-white transition ${ease} hover:bg-[#b83b0d] active:scale-[0.98]`}
+      className={`inline-flex items-center rounded-md bg-ember px-4 py-2 text-sm font-semibold text-black transition ${ease} hover:bg-[#b83b0d] active:scale-[0.98]`}
     >
       {t("enroll")}
     </Link>
@@ -80,15 +80,15 @@ export default function Layout() {
   return (
     <div className="relative min-h-[100dvh]">
       <div className="pointer-events-none fixed inset-0 -z-10 overflow-hidden" aria-hidden="true">
-        <div className="absolute -left-32 top-0 h-[28rem] w-[28rem] rounded-full bg-[#f15a24] opacity-20 blur-3xl" />
+        <div className="absolute -left-32 top-0 h-[28rem] w-[28rem] rounded-full bg-[#ec651a] opacity-20 blur-3xl" />
         <div className="absolute right-[-8rem] top-[40%] h-[26rem] w-[26rem] rounded-full bg-[#1d4e89] opacity-30 blur-3xl" />
-        <div className="absolute bottom-[-6rem] left-1/3 h-[20rem] w-[20rem] rounded-full bg-[#f15a24] opacity-10 blur-3xl" />
+        <div className="absolute bottom-[-6rem] left-1/3 h-[20rem] w-[20rem] rounded-full bg-[#ec651a] opacity-10 blur-3xl" />
       </div>
 
       <header className="fixed inset-x-0 top-0 z-30 border-b border-white/10 bg-[#07111e]/95 backdrop-blur-xl">
-        <div className="mx-auto flex h-20 max-w-6xl items-center gap-3 px-4 md:px-6">
+        <div className="mx-auto flex h-24 max-w-6xl items-center gap-3 px-4 md:px-6">
           <Link to="/" className="flex shrink-0 items-center" aria-label="XAE United">
-            <img src={media("logo-brand.png")} alt="" className="h-16 w-auto max-w-none shrink-0 object-contain" />
+            <img src={media("logo-oficial.png")} alt="" className="h-20 w-auto max-w-none shrink-0 rounded-md bg-white object-contain p-1" />
           </Link>
 
           <nav className="ml-6 hidden items-center gap-1 lg:flex" aria-label="Primary">
@@ -129,7 +129,7 @@ export default function Layout() {
             <Link to="/checkout" aria-label={t("bag")} className="relative grid h-10 w-10 place-items-center rounded-md text-white/80 hover:bg-white/10 hover:text-white">
               <ShoppingBag size={20} weight="light" />
               {count > 0 ? (
-                <span className="absolute right-1 top-1 grid h-4 min-w-4 place-items-center rounded-full bg-ember px-1 text-[10px] font-semibold text-white">
+                <span className="absolute right-1 top-1 grid h-4 min-w-4 place-items-center rounded-full bg-ember px-1 text-[10px] font-semibold text-black">
                   {count}
                 </span>
               ) : null}
@@ -151,7 +151,7 @@ export default function Layout() {
 
       {open ? (
         <div className="fixed inset-0 z-20 bg-[#07111e]/95 backdrop-blur-xl lg:hidden">
-          <nav className="mx-auto flex min-h-[100dvh] max-w-6xl flex-col justify-end gap-2 px-6 pb-12 pt-24">
+          <nav className="mx-auto flex min-h-[100dvh] max-w-6xl flex-col justify-end gap-2 px-6 pb-12 pt-28">
             {links.map(([to, label, end]) => (
               <NavLink key={to} to={to} end={end} className="text-4xl font-semibold tracking-tight text-white">
                 {label}
@@ -184,7 +184,7 @@ export default function Layout() {
         <div className="mx-auto grid max-w-6xl gap-8 px-4 py-10 md:grid-cols-3 md:px-6">
           <div>
             <div className="flex items-center gap-3">
-              <img src={media("logo-brand.png")} alt="XAE United Soccer Academy" className="h-28 w-auto max-w-none shrink-0 object-contain" />
+              <img src={media("logo-oficial.png")} alt="XAE United Soccer Academy" className="h-40 w-auto max-w-none shrink-0 rounded-md bg-white object-contain p-2" />
               <p className="text-sm text-sky/80">{t("footerTag")}</p>
             </div>
             <p className="mt-4 text-xs font-semibold uppercase tracking-[0.16em] text-ember">{t("social")}</p>

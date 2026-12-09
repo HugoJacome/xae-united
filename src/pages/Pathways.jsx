@@ -40,7 +40,7 @@ export default function Pathways() {
         <article className="overflow-hidden rounded-[1.25rem] bg-navy text-white md:col-span-6 md:grid md:grid-cols-2">
           <img src={fifth.image} alt={t("stageAlt")} className="h-auto w-full bg-paper object-contain" />
           <div className="p-7 md:p-10">
-            <p className="text-sm font-semibold text-[#f0b79a]">{fifth.ages}</p>
+            <p className="text-sm font-semibold text-white">{fifth.ages}</p>
             <h2 className="mt-2 text-3xl font-semibold tracking-tight">{tx(fifth.title, lang)}</h2>
             <p className="mt-2 font-medium text-white/80">{tx(fifth.kicker, lang)}</p>
             <p className="mt-4 max-w-md leading-relaxed text-white/80">{tx(fifth.text, lang)}</p>

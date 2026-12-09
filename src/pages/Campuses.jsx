@@ -7,7 +7,6 @@ const campusPhotos = [
   media("hero-2.jpg"),
   media("stage-1.jpg"),
   media("stage-4.jpg"),
-  media("stage-2.jpg"),
 ];
 
 function Block({ title, where, items, map, lang, onRequest, mapLabel }) {

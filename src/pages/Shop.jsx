@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { Check, WhatsappLogo } from "@phosphor-icons/react";
-import { campuses, gear, money, plans, whatsappHref } from "../content.js";
+import { campuses, gear, money, planPrice, plans, whatsappHref } from "../content.js";
 import { tx, useI18n } from "../i18n.jsx";
 import { useAcademy } from "../state.jsx";
 
@@ -24,14 +24,32 @@ export default function Shop() {
       <p className="mt-4 max-w-xl text-base leading-relaxed text-muted">{t("shopLead")}</p>
 
       <h2 className="mt-12 text-2xl font-semibold tracking-tight">{t("memberships")}</h2>
+      <label className="mt-5 block max-w-xs text-sm font-medium">
+        {t("chooseCampus")}
+        <select
+          value={campusId}
+          onChange={(event) => setCampusId(event.target.value)}
+          className="mt-1.5 block w-full rounded-xl bg-paper px-3.5 py-3 text-base text-ink ring-1 ring-line outline-none focus:ring-2 focus:ring-navy"
+        >
+          {campuses.map((item) => (
+            <option key={item.id} value={item.id}>
+              {item.name}
+            </option>
+          ))}
+        </select>
+      </label>
+      <p className="mt-3 max-w-xl text-sm text-muted">{t("planBNote")}</p>
       <div className="mt-5 grid gap-4 md:grid-cols-2">
-        {plans.map((plan) => (
+        {plans.map((plan) => {
+          const price = planPrice(plan, campusId);
+          const lineId = plan.prices ? `${plan.id}-${campus.id}` : plan.id;
+          return (
           <article
             key={plan.id}
             className={`rounded-[1.25rem] p-6 md:p-8 ${plan.featured ? "bg-navy text-white" : "bg-card ring-1 ring-line"}`}
           >
             <h3 className="text-lg font-semibold">{tx(plan.name, lang)}</h3>
-            <p className={`mt-3 text-5xl font-semibold tracking-tight ${plan.featured ? "text-white" : "text-ink"}`}>{money(plan.price)}</p>
+            <p className={`mt-3 text-5xl font-semibold tracking-tight ${plan.featured ? "text-white" : "text-ink"}`}>{money(price)}</p>
             <ul className="mt-5 space-y-2">
               {plan.points.map((point) => (
                 <li key={point.en} className="flex items-start gap-2 text-sm leading-relaxed">
@@ -44,17 +62,20 @@ export default function Shop() {
               type="button"
               onClick={() =>
                 add({
-                  id: plan.id,
-                  price: plan.price,
-                  name: plan.name,
+                  id: lineId,
+                  price,
+                  name: plan.prices
+                    ? { en: `${tx(plan.name, "en")} · ${campus.name}`, es: `${tx(plan.name, "es")} · ${campus.name}` }
+                    : plan.name,
                 })
               }
               className={`mt-6 rounded-full px-5 py-3 text-sm font-semibold transition duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] active:scale-[0.98] ${plan.featured ? "bg-white text-[#12243c]" : "bg-ember text-black hover:bg-[#b83b0d]"}`}
             >
-              {added === plan.id ? t("added") : t("add")}
+              {added === lineId ? t("added") : t("add")}
             </button>
           </article>
-        ))}
+          );
+        })}
       </div>
 
       <section className="mt-14 rounded-[1.25rem] bg-card p-6 ring-1 ring-line md:p-8">

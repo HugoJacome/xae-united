@@ -44,7 +44,7 @@ function EnrollLink() {
   const { t } = useI18n();
   return (
     <Link
-      to="/shop"
+      to="/enroll"
       className={`inline-flex items-center rounded-md bg-ember px-4 py-2 text-sm font-semibold text-black transition ${ease} hover:bg-[#b83b0d] active:scale-[0.98]`}
     >
       {t("enroll")}

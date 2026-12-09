@@ -140,16 +140,6 @@ export const campuses = [
       },
     ],
   },
-  {
-    id: "norwalk",
-    name: "Norwalk",
-    fee: 150,
-    pending: true,
-    winterWhere: { en: "Shared at enrollment", es: "Se confirma al inscribir" },
-    outdoorWhere: { en: "Shared at enrollment", es: "Se confirma al inscribir" },
-    winter: [],
-    outdoor: [],
-  },
 ];
 
 export const stages = [
@@ -210,18 +200,6 @@ export const stages = [
   },
 ];
 
-export const career = [
-  { year: "2001", club: "Club Macará", role: { en: "Assistant coach · Serie A", es: "Asistente técnico · Serie A" } },
-  { year: "2012", club: "Club Deportivo Quevedo", role: { en: "Head coach", es: "Director técnico" } },
-  { year: "2014", club: "Club El Globo", role: { en: "Head coach", es: "Director técnico" } },
-  { year: "2015", club: "Club Bolívar", role: { en: "Head coach", es: "Director técnico" } },
-  { year: "2017", club: "Club América", role: { en: "Technical staff", es: "Cuerpo técnico" } },
-  { year: "2017–2019", club: "Club Técnico Universitario", role: { en: "Technical staff · Serie A", es: "Cuerpo técnico · Serie A" } },
-  { year: "", club: "Club LDU Portoviejo", role: { en: "Listed in his coaching pathway", es: "En su trayectoria de formación" } },
-  { year: "2019–2020", club: "Club Olmedo", role: { en: "Head coach · Serie B", es: "Director técnico · Serie B" } },
-  { year: "2022", club: "Club Fortecalza", role: { en: "Head coach", es: "Director técnico" } },
-];
-
 export const plans = [
   {
     id: "plan-a",
@@ -235,16 +213,23 @@ export const plans = [
   },
   {
     id: "plan-b",
-    price: 400,
     featured: true,
     name: { en: "Plan B", es: "Plan B" },
+    prices: { stamford: 600, other: 500 },
     points: [
+      { en: "2 full uniforms", es: "2 uniformes completos" },
+      { en: "Hoodie and pants", es: "Buso y pantalón" },
       { en: "3 months of training", es: "3 meses de entrenamiento" },
-      { en: "2 training uniforms", es: "2 uniformes de entrenamiento" },
-      { en: "Insurance and tournaments", es: "Seguro y torneos" },
+      { en: "Insurance", es: "Seguro" },
+      { en: "Tournaments", es: "Torneos" },
     ],
   },
 ];
+
+export function planPrice(plan, campusId) {
+  if (!plan.prices) return plan.price;
+  return campusId === "stamford" ? plan.prices.stamford : plan.prices.other;
+}
 
 export const gear = [
   { id: "uniform", image: media("gear-uniform.jpg"), name: { en: "Sky blue uniform", es: "Uniforme celeste" } },

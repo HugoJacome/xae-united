@@ -126,7 +126,16 @@ export function AcademyProvider({ children }) {
         setSeq((value) => value + 1);
       }
       const next = { ...player, code };
-      setUser((current) => (current ? { ...current, player: next } : current));
+      setUser((current) =>
+        current
+          ? { ...current, name: current.name || player.guardianName, player: next }
+          : {
+              id: `family-${Date.now()}`,
+              name: player.guardianName,
+              email: player.guardianEmail,
+              player: next,
+            },
+      );
       return next;
     }
 

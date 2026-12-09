@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { FacebookLogo, InstagramLogo, TiktokLogo, WhatsappLogo } from "@phosphor-icons/react";
-import { campuses, career, media, money, socials, whatsappHref } from "../content.js";
+import { campuses, media, money, socials, whatsappHref } from "../content.js";
 import { tx, useI18n } from "../i18n.jsx";
 
 const ease = "duration-700 ease-[cubic-bezier(0.32,0.72,0,1)]";
@@ -130,7 +130,7 @@ export default function Home() {
           <p className="mt-4 max-w-md text-base leading-relaxed text-muted">{t("heroSub")}</p>
           <div className="mt-6 flex flex-wrap items-center gap-3">
             <Link
-              to="/shop"
+              to="/enroll"
               className="inline-flex items-center rounded-md bg-ember px-5 py-3 text-sm font-semibold text-black transition duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] hover:bg-[#b83b0d] active:scale-[0.98]"
             >
               {t("enroll")}
@@ -212,17 +212,6 @@ export default function Home() {
         </ul>
       </section>
 
-      <section className="mx-auto grid max-w-6xl gap-4 px-4 md:grid-cols-2 md:px-6">
-        <article className="rounded-[1.25rem] bg-card px-7 py-10 shadow-[0_24px_50px_-36px_rgba(18,40,70,0.45)] md:px-10 md:py-14">
-          <h2 className="text-3xl font-semibold tracking-tight">{t("missionTitle")}</h2>
-          <p className="mt-5 max-w-xl text-xl leading-snug text-ink">{t("missionBody")}</p>
-        </article>
-        <article className="rounded-[1.25rem] bg-navy px-7 py-10 text-white md:px-10 md:py-14">
-          <h2 className="text-3xl font-semibold tracking-tight">{t("visionTitle")}</h2>
-          <p className="mt-5 max-w-xl text-xl leading-snug text-white/90">{t("visionBody")}</p>
-        </article>
-      </section>
-
       <section className="mx-auto grid max-w-6xl items-start gap-10 px-4 py-24 md:px-6 md:py-28 lg:grid-cols-12">
         <div className="lg:col-span-5">
           <div className="relative mx-auto max-w-md">
@@ -233,9 +222,7 @@ export default function Home() {
         <div className="lg:col-span-7">
           <h2 className="text-4xl font-semibold tracking-tight">Xavier Aguirre S.</h2>
           <p className="mt-2 text-base font-medium text-sky">{t("coachRole")}</p>
-          <p className="mt-5 max-w-xl text-base leading-relaxed text-muted">{t("coachBody")}</p>
-          <p className="mt-3 max-w-xl text-base leading-relaxed text-muted">{t("coachLicense")}</p>
-          <p className="mt-3 max-w-xl text-base leading-relaxed text-muted">{t("coachTen")}</p>
+          <p className="mt-5 max-w-xl text-base leading-relaxed text-muted">{t("coachTen")}</p>
           <a
             href={whatsappHref}
             target="_blank"
@@ -245,18 +232,6 @@ export default function Home() {
             <WhatsappLogo size={18} weight="light" aria-hidden="true" />
             {t("askTen")}
           </a>
-          <h3 className="mt-10 text-lg font-semibold">{t("careerTitle")}</h3>
-          <ol className="mt-3 divide-y divide-line">
-            {career.map((item) => (
-              <li key={`${item.year}-${item.club}`} className="grid grid-cols-[5.5rem_1fr] gap-3 py-3">
-                <span className="text-sm font-semibold text-sky">{item.year || "—"}</span>
-                <span>
-                  <span className="block font-semibold">{item.club}</span>
-                  <span className="block text-sm text-muted">{tx(item.role, lang)}</span>
-                </span>
-              </li>
-            ))}
-          </ol>
         </div>
       </section>
 
@@ -269,7 +244,7 @@ export default function Home() {
             <p className="mt-2 text-muted">{t("closeBody")}</p>
           </div>
           <Link
-            to="/shop"
+            to="/enroll"
             className="inline-flex items-center rounded-md bg-ember px-5 py-3 text-sm font-semibold text-black transition duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] hover:bg-[#b83b0d] active:scale-[0.98]"
           >
             {t("enroll")}

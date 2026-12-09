@@ -89,7 +89,7 @@ export default function Account() {
       )}
 
       <div className="mt-8">
-        {user.player ? <Profile player={user.player} /> : order ? <Registration /> : null}
+        {user.player ? <Profile player={user.player} /> : <Registration />}
       </div>
     </div>
   );
@@ -130,7 +130,7 @@ function Profile({ player }) {
   );
 }
 
-function Registration() {
+export function Registration() {
   const { t } = useI18n();
   const { user, savePlayer } = useAcademy();
   const [form, setForm] = useState({
@@ -228,7 +228,7 @@ function Registration() {
     <form onSubmit={submit} className="grid gap-4">
       <div>
         <h2 className="text-3xl font-semibold tracking-tight">{t("formTitle")}</h2>
-        <p className="mt-2 max-w-2xl text-muted">{t("formLead")}</p>
+        {user?.player ? null : <p className="mt-2 max-w-2xl text-muted">{t("formLead")}</p>}
         <p className="mt-1 text-sm text-muted">{t("demoStore")}</p>
       </div>
 

@@ -7,6 +7,7 @@ import Campuses from "./pages/Campuses.jsx";
 import Shop from "./pages/Shop.jsx";
 import Checkout from "./pages/Checkout.jsx";
 import Account from "./pages/Account.jsx";
+import Enroll from "./pages/Enroll.jsx";
 
 function ScrollManager() {
   const location = useLocation();
@@ -32,6 +33,7 @@ export default function App() {
           <Route index element={<Home />} />
           <Route path="pathways" element={<Pathways />} />
           <Route path="campuses" element={<Campuses />} />
+          <Route path="enroll" element={<Enroll />} />
           <Route path="shop" element={<Shop />} />
           <Route path="checkout" element={<Checkout />} />
           <Route path="account" element={<Account />} />
